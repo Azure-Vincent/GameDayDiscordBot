@@ -1,0 +1,212 @@
+# AI generated gitignore courtesy of BlackBox.AI
+# .NET Core
+bin/
+obj/
+*.csproj.user
+*.cache
+*.dll
+*.exe
+*.pdb
+*.nupkg
+*.snupkg
+*.user
+*.userosscache
+*.sln.docstates
+!.gitignore
+!.editorconfig
+
+# .NET User-Specific Files
+*.[Uu]ser
+*.[Uu]serosscache
+*.userprefs
+*.suo
+*.sln.docstates
+
+# User-specific updates to global config
+.DS_Store
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/extensions.json
+
+# NuGet
+packages/
+*.nupkg
+# NuGet v3 cache
+~/.nuget/packages/
+# NuGet v2 cache
+~/.nuget/
+# External NuGet packages
+packages/
+# The packages folder can be ignored because of Package Restore
+**/[Pp]ackages/*
+# except build/, which is used as an MSBuild target.
+!**/[Pp]ackages/build/
+# Uncomment if necessary however generally it will be regenerated when needed
+#!**/[Pp]ackages/repositories.config
+# NuGet v3 temporary files
+*.nuget.props
+*.nuget.targets
+
+# Windows telemetry
+VsTelemetryServicesAcceptedFile
+
+# Windows .NET Core tools
+*.dotnet/tools
+
+# Build Results
+**/bin/
+**/obj/
+**/bld/
+**/Debug/
+**/Release/
+**/net*/
+**/publish/
+**/out/
+**/build/
+
+# Visual Studio / Rider cache
+.vscode/
+.vs/
+.idea/
+*.suo
+*.ntvs*
+*.ncb
+*.user
+*.userosscache
+*.[Cc]l[wW]
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Rr]elease/
+[Dd]ebug/
+[Aa]naconda/
+[Vv]env/
+[Ee]nv/
+node_modules/
+
+# Logs and temp files (common for bots)
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# Environment and secrets (critical for bots!)
+.env
+.env.local
+.env.development
+.env.production
+secrets.json
+appsettings.json  # If it contains secrets; use appsettings.Development.json for local
+*.key
+*.pem
+*.crt
+*.pfx
+
+# Project-specific: Bot data and subscriptions (avoid leaking user/role IDs)
+subscriptions.json
+data/
+db/
+*.db
+*.sqlite
+
+# API keys or tokens (if accidentally saved in files)
+*.token
+bot_token.txt
+api_key.txt
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage results
+*.lcov
+**/coverage/*
+**/lcoverage/
+coverage/
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# Windows Installer files from build outputs
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# JetBrains Rider
+.idea/
+*.dotSettings.user
+*.dotSettings.user.local
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains Rider
+.idea/
+*.dotSettings.user
+*.dotSettings.user.local
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~.nib
+local.properties
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js
+.next/
+
+# Stylelint
+.stylelintcache
+
+# Optional: Ignore Docker files if you add containerization later
+Dockerfile.local
+.dockerignore
+
+# Optional: Ignore any custom build scripts or tests if not committing
+test-results/
+coverage/
